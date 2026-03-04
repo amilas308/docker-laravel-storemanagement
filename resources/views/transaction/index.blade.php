@@ -1,3 +1,6 @@
-<div>
-    <!-- Knowing is not enough; we must apply. Being willing is not enough; we must do. - Leonardo da Vinci -->
-</div>
+<x-app-layout>
+
+    <div class="container">
+        <h2>All Transactions</h2>
+    </div>
+</x-app-layout>

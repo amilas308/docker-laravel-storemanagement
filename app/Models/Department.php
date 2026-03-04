@@ -11,7 +11,7 @@ class Department extends Model
     use HasFactory;
     protected $fillable = [
         'name', 
-        'description'
+        // 'description'
     ];
     public function transactions(){
         return $this->hasMany(Transaction::class);

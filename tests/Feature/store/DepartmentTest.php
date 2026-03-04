@@ -20,7 +20,7 @@ class DepartmentTest extends TestCase
 
         $response = $this->actingAs($user)->post('/departments', [
             'name' => 'Engineering',
-            'description' => 'Handles technical equipment'
+            // 'descripti' => 'Handles technical equipment'
         ]);
 
         $response->assertRedirect(); // or assertStatus(302)
